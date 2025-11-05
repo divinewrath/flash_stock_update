@@ -1,0 +1,17 @@
+{
+    "name": "bpfnet/flash-sale-stock-update",
+    "version": "1.0.0",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "require": {
+        "magento/framework": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Bpfnet\\FlashSaleStockUpdate\\": ""
+        }
+    }
+}

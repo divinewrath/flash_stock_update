@@ -1,0 +1,24 @@
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Bpfnet\FlashSaleStockUpdate\ViewModel\Stock $viewModel */
+$viewModel = $block->getViewModel();
+?>
+
+<div id="flash-sale-stock-update" data-bind="scope: 'stock-updater'">
+    <!-- ko template: getTemplate() --><!-- /ko -->
+</div>
+<script type="text/x-magento-init">
+{
+    "*": {
+        "Magento_Ui/js/core/app": {
+            "components": {
+                "stock-updater": {
+                    "component": "Bpfnet_FlashSaleStockUpdate/js/stock-updater",
+                    "productId": "<?= $viewModel->getProductId() ?>",
+                    "storeId": "<?= $viewModel->getStoreId() ?>"
+                }
+            }
+        }
+    }
+}
+</script>
